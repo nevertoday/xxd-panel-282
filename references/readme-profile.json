@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 282｜Soft-focus Organic: keeps the photo and distils its subject into one small abstract identity mark that hints at its source without copying it — a building becomes a structural sign, a plant a growth form, a person a remembered outline — built from translucent overlapping layers, soft-focus diffusion, a few raster fragments and organic curves with controlled asymmetry, in a low-contrast milky pastel palette (milk white, nude pink, misty pink, grey-green, pale olive, soft wine, pale blue) from the photo, centred and balanced in generous whitespace with a few fine lines or circular orbits and tiny sans-serif lettering kept at a distance. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-282 or asks for a soft-focus organic logo, translucent pastel symbol or ethereal abstract mark from a photo.",
-  "short_description": "柔焦有机：把照片主体柔化成一枚半透明叠层、乳白粉彩的抽象标识",
+  "short_description": "淡彩雾影·半透明叠层·显微载玻片：把照片主体柔化成一枚半透明叠层、乳白粉彩的抽象标识",
   "zh-CN": {
-    "name": "柔焦有机",
+    "name": "淡彩雾影·半透明叠层·显微载玻片",
+    "old_name": "柔焦有机",
+    "open": "嫌原照片太满太实？实物到了这里，会散成几层半透明的柔雾，外面再套着极细的圆轨。",
+    "points": [
+      {
+        "title": "停住的银杏又转起来了",
+        "text": "蓝天下的银杏枝那张，原图里的叶片定格在半空，到了画里，叶子化成了半透明的弧片，叶梢还散出像素小格。这些弧片顺势一旋，停住的枝叶就像正被风吹着转。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "油重的拉面变轻了",
+        "text": "拉面那张靠透光的薄片和虚化的边缘换了质地。叉烧和木勺一层层透着底色，油重的一碗面变得又轻又松。外圈再绕着几道极细的弧线，正好把散开的薄片轻轻收紧。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "新手常直接写「加模糊」或者「极简图标」，这么写要么糊成脏色块，要么死板得像个商标。改法是把半透明叠层、柔焦扩散和局部像素碎裂都写清楚，再套上几根极细的圆轨，松散的色雾就有了骨架。",
+    "trick_prompt": "米白底抽象符号，主体化作半透明柔焦叠层色片，边缘带局部像素碎裂；套极细圆弧轨迹线，提取原图低饱和粉彩配色，配极小无衬线字。",
+    "when": "主色干净的照片：一枝银杏、一座石拱桥，或者一片花田。",
     "tagline": "把照片主体柔化成一枚半透明叠层、乳白粉彩的抽象小标识。",
     "look": "原照片保留；主体不被具体描摹，而是变成它的象征：建筑成为结构符号，植物成为生长形态，人物成为轮廓记忆，看得出来源，但不是复制。形体由半透明的层层叠加、柔焦扩散、少量像素碎片和有机曲线组成，略带不对称。颜色是低对比、像经过柔光的乳白、裸粉、雾粉、灰绿、浅橄榄、柔和酒红和淡蓝。标识完整、居中、不大，周围大片留白，可有几条细线或圆形轨迹，极小的无衬线字与它保持距离。",
     "traits": ["半透明叠层", "柔焦扩散", "乳白粉彩", "有机轮廓", "抽象标识"],
