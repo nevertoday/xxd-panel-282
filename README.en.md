@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 282｜Soft-focus Organic
+# XXD Panel 282｜Pastel Haze · Translucent Layering · Microscope Slide
 
 **Softens the subject of your photo into one small abstract mark of translucent layers and milky pastels.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Does the original photo feel too full and solid? Here, the subject breaks into soft, translucent veils, with a few very fine arcs around it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="The frozen ginkgo starts turning again"><br><strong>The frozen ginkgo starts turning again</strong><br>In the image of a ginkgo branch under a blue sky, the leaves in the original photo are frozen in midair. In the finished image, they become translucent curved shapes, with tiny pixel squares breaking up their tips. The shapes swirl together, making the still leaves look as if they're being turned by the wind.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A lighter bowl of ramen"><br><strong>A lighter bowl of ramen</strong><br>The ramen image gets a new feel from translucent layers and softened edges. The chashu and wooden spoon show the colour beneath them, layer by layer, making this rich bowl feel light and airy. A few very fine arcs loop around the outside, gently drawing the scattered layers together.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often write “add blur” or “minimalist icon”. That can turn into a muddy patch or a stiff-looking logo. Spell out translucent layering, soft-focus diffusion and local pixel breakup, then add a few very fine arcs. They give the loose haze of colour a frame.
+
+Copy this line:
+
+> Abstract symbol on an ivory background, translucent soft-focus colour layers forming the subject, with local pixel breakup along the edges; add very fine curved arc lines, draw a low-saturation pastel palette from the original image, and use tiny sans-serif lettering.
+
+**When to use it:** Photos with clean main colours: a ginkgo branch, a stone arch bridge, or a flower field.
+
+**Formerly:** Soft-focus Organic<br>**Keywords:** Translucent layers · Soft-focus diffusion · Milky pastels · Organic outline · Abstract mark
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 282 prompt.
 
-- **What it looks like:** Your photo stays; the subject is not traced but turned into its symbol: a building becomes a structural sign, a plant a growth form, a person a remembered outline, recognisable in origin but not a copy. The shape is made of translucent overlapping layers, soft-focus diffusion, a few raster fragments and organic curves with slight asymmetry. Colours are low-contrast and gently filtered: milk white, nude pink, misty pink, grey-green, pale olive, soft wine and pale blue. The mark is whole, centred and modest in size within wide whitespace, perhaps with a few fine lines or circular orbits, and tiny sans-serif lettering kept at a distance.
-- **Keywords:** Translucent layers · Soft-focus diffusion · Milky pastels · Organic outline · Abstract mark
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

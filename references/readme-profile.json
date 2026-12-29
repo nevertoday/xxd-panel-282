@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 282｜Soft-focus Organic: keeps the photo and distils its subject into one small abstract identity mark that hints at its source without copying it — a building becomes a structural sign, a plant a growth form, a person a remembered outline — built from translucent overlapping layers, soft-focus diffusion, a few raster fragments and organic curves with controlled asymmetry, in a low-contrast milky pastel palette (milk white, nude pink, misty pink, grey-green, pale olive, soft wine, pale blue) from the photo, centred and balanced in generous whitespace with a few fine lines or circular orbits and tiny sans-serif lettering kept at a distance. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-282 or asks for a soft-focus organic logo, translucent pastel symbol or ethereal abstract mark from a photo.",
+  "skill_description": "XXD Panel 282｜Pastel Haze · Translucent Layering · Microscope Slide: keeps the photo and distils its subject into one small abstract identity mark that hints at its source without copying it — a building becomes a structural sign, a plant a growth form, a person a remembered outline — built from translucent overlapping layers, soft-focus diffusion, a few raster fragments and organic curves with controlled asymmetry, in a low-contrast milky pastel palette (milk white, nude pink, misty pink, grey-green, pale olive, soft wine, pale blue) from the photo, centred and balanced in generous whitespace with a few fine lines or circular orbits and tiny sans-serif lettering kept at a distance. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-282 or asks for a soft-focus organic logo, translucent pastel symbol or ethereal abstract mark from a photo.",
   "short_description": "淡彩雾影·半透明叠层·显微载玻片：把照片主体柔化成一枚半透明叠层、乳白粉彩的抽象标识",
   "zh-CN": {
     "name": "淡彩雾影·半透明叠层·显微载玻片",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Soft-focus Organic",
+    "name": "Pastel Haze · Translucent Layering · Microscope Slide",
+    "old_name": "Soft-focus Organic",
+    "open": "Does the original photo feel too full and solid? Here, the subject breaks into soft, translucent veils, with a few very fine arcs around it.",
+    "points": [
+      {
+        "title": "The frozen ginkgo starts turning again",
+        "text": "In the image of a ginkgo branch under a blue sky, the leaves in the original photo are frozen in midair. In the finished image, they become translucent curved shapes, with tiny pixel squares breaking up their tips. The shapes swirl together, making the still leaves look as if they're being turned by the wind.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "A lighter bowl of ramen",
+        "text": "The ramen image gets a new feel from translucent layers and softened edges. The chashu and wooden spoon show the colour beneath them, layer by layer, making this rich bowl feel light and airy. A few very fine arcs loop around the outside, gently drawing the scattered layers together.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Beginners often write “add blur” or “minimalist icon”. That can turn into a muddy patch or a stiff-looking logo. Spell out translucent layering, soft-focus diffusion and local pixel breakup, then add a few very fine arcs. They give the loose haze of colour a frame.",
+    "trick_prompt": "Abstract symbol on an ivory background, translucent soft-focus colour layers forming the subject, with local pixel breakup along the edges; add very fine curved arc lines, draw a low-saturation pastel palette from the original image, and use tiny sans-serif lettering.",
+    "when": "Photos with clean main colours: a ginkgo branch, a stone arch bridge, or a flower field.",
     "tagline": "Softens the subject of your photo into one small abstract mark of translucent layers and milky pastels.",
     "look": "Your photo stays; the subject is not traced but turned into its symbol: a building becomes a structural sign, a plant a growth form, a person a remembered outline, recognisable in origin but not a copy. The shape is made of translucent overlapping layers, soft-focus diffusion, a few raster fragments and organic curves with slight asymmetry. Colours are low-contrast and gently filtered: milk white, nude pink, misty pink, grey-green, pale olive, soft wine and pale blue. The mark is whole, centred and modest in size within wide whitespace, perhaps with a few fine lines or circular orbits, and tiny sans-serif lettering kept at a distance.",
     "traits": ["Translucent layers", "Soft-focus diffusion", "Milky pastels", "Organic outline", "Abstract mark"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ソフトフォーカスの有機",
-    "tagline": "写真の主役を、半透明の重なりと乳白色のパステルでできた小さな抽象マークにやわらげます。",
+    "name": "淡彩のもや・半透明の重なり・顕微鏡用スライドガラス",
+    "old_name": "ソフトフォーカスの有機",
+    "open": "元の写真が情報量たっぷりで、くっきりしすぎていませんか？ 実物は何層もの半透明な柔らかい霧にほどけ、外側にはごく細い円軌道が重なります。",
+    "points": [
+      {
+        "title": "止まったイチョウがまた回りだす",
+        "text": "青空を背景にしたイチョウの枝の絵です。元の写真では葉が空中で止まっていますが、絵では半透明の弧を描く薄片になり、葉先から小さなピクセルの四角が散っています。その薄片がそのままくるりと回ると、止まっていた枝葉が風に吹かれて回っているように見えます。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "油っこいラーメンが軽やかに",
+        "text": "ラーメンの絵は、光を通す薄片とぼかした縁で質感を変えています。チャーシューと木のおたまは、下の色が透ける層になり、油っこい一杯が、軽やかでふんわりとした印象になります。外側にごく細い弧線をいくつか巡らせると、散らばった薄片がほどよくまとまります。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "初心者はつい「ぼかしを加える」か「ミニマルなアイコン」とだけ書きがちです。そうすると、汚れた色のかたまりになったり、ロゴのように硬くなったりします。半透明の重なり、ソフトフォーカスの拡散、部分的なピクセルの崩れを具体的に書き、ごく細い円軌道を数本重ねます。散らばった色の霧に、芯が通ります。",
+    "trick_prompt": "生成り色の背景に抽象的なシンボル。主役は半透明の重なりを持つ色片にし、縁には部分的なピクセルの崩れを入れる。ごく細い円弧の軌跡線を重ね、元の写真から彩度を抑えたパステルカラーの配色を取り入れ、極小のサンセリフ体の文字を添える。",
+    "when": "主な色が澄んだ写真に。イチョウの枝、石造りのアーチ橋、または花畑など。",
+    "tagline": "写真の主役を、半透明の重なりと乳白色のパステルカラーで、小さな抽象シンボルへとやわらかく変えます。",
     "look": "元の写真は残し、主役をそのまま描くのではなく、その象徴に変えます。建物は構造の記号に、植物は成長の形に、人物は記憶の中の輪郭になり、出どころはわかっても写しではありません。形は半透明の層の重なり、ソフトフォーカスのにじみ、わずかなピクセルの断片、有機的な曲線でできていて、少し非対称です。色はコントラストが低く、やわらかな光を通したような乳白、ヌードピンク、霧のピンク、灰緑、淡いオリーブ、柔らかなワインレッド、淡い青です。マークは欠けずに中央に、大きすぎず置かれ、まわりは広い余白で、細い線や円の軌跡が少しあり、ごく小さなサンセリフの文字が距離をとって添えられます。",
-    "traits": ["半透明の重なり", "ソフトフォーカス", "乳白のパステル", "有機的な輪郭", "抽象マーク"],
+    "traits": ["半透明の重なり", "ソフトフォーカスの拡散", "乳白色のパステルカラー", "有機的な輪郭", "抽象的なシンボル"],
     "good": [
       "やわらかく成長を感じる主役：一輪の花、一枚の葉、果実、雲",
       "色が淡く光のやわらかな写真：朝霧の湖、窓辺のレースカーテン、淡い色の建物",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "소프트 포커스 유기체",
-    "tagline": "사진 속 주인공을 반투명한 겹침과 우윳빛 파스텔로 된 작은 추상 마크로 부드럽게 바꿉니다.",
+    "name": "옅은 색안개 · 반투명 겹침 · 현미경 슬라이드",
+    "old_name": "소프트 포커스 유기체",
+    "open": "원본 사진이 너무 꽉 차고 묵직하게 느껴지나요? 사물은 여기서 몇 겹의 반투명한 안개로 흩어지고, 바깥에는 아주 가는 원형 궤도가 둘러져요.",
+    "points": [
+      {
+        "title": "멈춘 은행잎이 다시 돌기 시작해요",
+        "text": "푸른 하늘 아래 은행나무 가지 그림이에요. 원본 사진 속 잎은 공중에 멈춰 있지만, 그림에서는 반투명한 곡선 조각으로 바뀌고 잎 끝에는 작은 픽셀 조각이 흩어져요. 곡선 조각이 자연스럽게 회전하면서, 멈춰 있던 가지와 잎이 바람에 휘날리듯 돌아가는 것처럼 보여요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "기름진 라멘이 가벼워졌어요",
+        "text": "라멘 그림에서는 빛을 통과시키는 얇은 조각과 흐릿한 가장자리로 질감이 달라졌어요. 차슈와 나무 국자가 밑색이 비칠 만큼 겹겹이 놓여서, 기름기 많은 라멘 한 그릇이 가볍고 여유로워 보여요. 바깥에 두른 아주 가는 곡선 몇 줄이 흩어진 얇은 조각을 살짝 모아 줘요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "초보자는 흔히 '흐리게'나 '미니멀 아이콘'이라고 바로 적어요. 그렇게 하면 지저분한 색 덩어리가 되거나 로고처럼 딱딱해지기 쉬워요. 반투명 겹침, 소프트 포커스 확산, 부분적인 픽셀 파편화를 구체적으로 적고 아주 가는 원형 궤도를 몇 개 둘러 주세요. 그러면 흩어진 색안개에 뼈대가 생겨요.",
+    "trick_prompt": "아이보리색 바탕의 추상 기호, 주인공은 반투명한 소프트 포커스 겹침 색면으로 표현하고 가장자리는 부분적으로 픽셀 파편화, 아주 가는 원형 궤도선, 원본 사진의 저채도 파스텔 배색 추출, 아주 작은 산세리프 글자",
+    "when": "주조색이 깔끔한 사진에 잘 맞아요. 은행나무 가지 하나, 돌 아치 다리 하나, 또는 꽃밭 한 조각처럼요.",
+    "tagline": "사진 속 주인공을 부드럽게 다듬어 반투명 겹침과 우윳빛 파스텔로 된 작은 추상 기호 하나로 만들어요.",
     "look": "원본 사진은 남기고, 주인공을 그대로 그리지 않고 그 상징으로 바꿉니다. 건물은 구조의 기호로, 식물은 자라는 형태로, 사람은 기억 속 윤곽으로 바뀌어, 출처는 짐작되지만 복제는 아닙니다. 형태는 반투명한 층의 겹침, 소프트 포커스 번짐, 약간의 픽셀 조각, 유기적인 곡선으로 이루어지고 살짝 비대칭입니다. 색은 대비가 낮고 부드러운 빛을 거친 듯한 우윳빛, 누드 핑크, 안개 핑크, 회녹색, 연한 올리브, 부드러운 와인색, 연파랑입니다. 마크는 온전한 모습으로 가운데에 크지 않게 놓이고 주변은 넓은 여백이며, 가는 선이나 원형 궤적이 조금 있고 아주 작은 산세리프 글자가 거리를 두고 붙습니다.",
-    "traits": ["반투명 겹침", "소프트 포커스", "우윳빛 파스텔", "유기적 윤곽", "추상 마크"],
+    "traits": ["반투명 겹침", "부드러운 초점 확산", "우윳빛 파스텔", "유기적인 윤곽", "추상 기호"],
     "good": [
       "부드럽고 자라는 느낌의 주인공: 꽃 한 송이, 잎 한 장, 과일, 구름",
       "색이 연하고 빛이 부드러운 사진: 아침 안개 낀 호수, 창가의 얇은 커튼, 밝은색 건물",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "العضوي بتركيز ناعم",
-    "tagline": "يليّن العنصر الرئيسي في صورتك ليصير علامة مجرّدة صغيرة من طبقات شفافة وألوان باستيل حليبية.",
+    "name": "ضباب باهت الألوان · طبقات شبه شفافة متراكبة · شريحة مجهرية",
+    "old_name": "العضوي بتركيز ناعم",
+    "open": "هل تبدو الصورة الأصلية مزدحمة وصلبة أكثر مما ينبغي؟ هنا يتفكك العنصر في الصورة إلى طبقات من ضباب ناعم شبه شفاف، وتحيط به مسارات دائرية دقيقة للغاية.",
+    "points": [
+      {
+        "title": "أوراق الجنكة الساكنة تدور من جديد",
+        "text": "في صورة غصن الجنكة تحت السماء الزرقاء، أوراق الصورة الأصلية معلّقة في الهواء. أمّا في الرسم، فتحوّلت الأوراق إلى رقائق منحنية شبه شفافة، وتتبعثر عند أطرافها مربعات بكسلية صغيرة. تلتف الرقائق مع انحناءاتها، فيبدو الغصن الساكن كأن الريح تديره.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "رامن دسم صار خفيفاً",
+        "text": "في صورة الرامن، تغيّر الملمس بفضل رقائق رقيقة تسمح بمرور الضوء وحواف مطموسة. تظهر شرائح لحم الخنزير المشوي والملعقة الخشبية طبقة بعد طبقة، مع بقاء اللون الذي تحتها ظاهراً؛ فيبدو وعاء الرامن الغني بالزيت خفيفاً ومنساباً. وتلتف حوله بضعة أقواس دقيقة للغاية، فتضم الرقائق المتناثرة برفق.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "غالباً ما يكتب المبتدئون مباشرةً «أضف ضبابية» أو «أيقونة بسيطة». بهذه الصياغة، قد تتحول الصورة إلى لطخات لونية موحلة أو تبدو جامدة كشعار. اكتب بوضوح: طبقات شبه شفافة متراكبة، وانتشار ضبابي ناعم، وتفتت بكسلي موضعي، ثم أضف بضعة مسارات قوسية دقيقة للغاية. هكذا يصبح للضباب اللوني المتناثر هيكل.",
+    "trick_prompt": "رمز تجريدي على خلفية بلون العاج، يتحول العنصر الرئيسي إلى رقائق لونية متراكبة شبه شفافة وناعمة التركيز، مع تفتت بكسلي موضعي عند الحواف؛ أضف مسارات قوسية دقيقة للغاية، واستخرج لوحة ألوان باستيل منخفضة التشبع من الصورة الأصلية، مع كتابة صغيرة جداً بخط خالٍ من الزوائد.",
+    "when": "صور ذات ألوان رئيسية نقية: غصن جنكة، أو جسر حجري مقوّس، أو حقل زهور.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى علامة تجريدية صغيرة من طبقات شبه شفافة وألوان باستيل حليبية.",
     "look": "تبقى صورتك، ولا يُنسخ العنصر بل يتحول إلى رمزه: يصير المبنى علامة بنيوية، والنبتة هيئة نموّ، والشخص خطاً خارجياً من الذاكرة، فيُعرف أصله دون أن يكون نسخة منه. يتكوّن الشكل من طبقات شفافة متراكبة وانتشار ضبابي ناعم وشظايا بكسل قليلة ومنحنيات عضوية فيها لا تماثل خفيف. الألوان منخفضة التباين كأنها مرّت عبر ضوء ناعم: أبيض حليبي ووردي بلون البشرة ووردي ضبابي وأخضر رمادي وزيتوني فاتح ونبيذي هادئ وأزرق باهت. العلامة مكتملة ومتوسطة الحجم في الوسط، وحولها فراغ واسع، مع خطوط رفيعة أو مدارات دائرية قليلة، وحروف صغيرة جداً بلا زوائد تبتعد عنها.",
-    "traits": ["طبقات شفافة", "انتشار ضبابي ناعم", "باستيل حليبي", "خطوط عضوية", "علامة مجرّدة"],
+    "traits": ["طبقات شبه شفافة متراكبة", "انتشار ضبابي ناعم", "ألوان باستيل حليبية", "خطوط عضوية", "علامة تجريدية"],
     "good": [
       "عناصر ناعمة فيها إحساس بالنمو: زهرة، ورقة شجر، ثمرة، غيمة",
       "صور فاتحة الألوان ناعمة الإضاءة: بحيرة في ضباب الصباح، ستارة شفافة عند النافذة، مبنى فاتح اللون",
